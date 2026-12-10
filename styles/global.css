@@ -1,0 +1,17 @@
+:root {
+    --grey-color: #C2C2C2;
+    --white-color: white;
+    --green-color: #008F1F;
+    --blue-color: #56A5E4;
+}
+
+
+
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
