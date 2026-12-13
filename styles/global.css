@@ -42,16 +42,28 @@ nav {
     background-color: var(--blue-color);
     color: var(--white-color);
     padding: var(--l);
+}
 
-
-
-
+.nav-items {
+    display: flex;
+    gap: var(--m);
+    color: var(--white-color);
 }
 
 .nav-title {
     color: var(--white-color);
 }
+
 a {
     text-decoration: none;
     color: inherit;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: inherit;
+}
+
+.actual-menu {
+    font-weight: bold;
 }
