@@ -1,8 +1,16 @@
 :root {
-    --grey-color: #C2C2C2;
-    --white-color: white;
-    --green-color: #008F1F;
-    --blue-color: #56A5E4;
+    --blue-color: #14213d;
+    --orange-color: #fca311;
+    --grey-color: #e5e5e5;
+    --white-color: #ffffff;
+    --black-color: #000000;
+
+    --s: 5px;
+    --m: 15px;
+    --l: 30px;
+    --xl: 50px;
+
+    --font-family: "Inter", sans-serif;
 }
 
 
@@ -14,4 +22,36 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+
+    font-family: var(--font-family);
+
+    color: var(--black-color);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 1000;
+
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    background-color: var(--blue-color);
+    color: var(--white-color);
+    padding: var(--l);
+
+
+
+
+}
+
+.nav-title {
+    color: var(--white-color);
+}
+a {
+    text-decoration: none;
+    color: inherit;
 }
