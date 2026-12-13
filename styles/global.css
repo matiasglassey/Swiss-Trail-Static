@@ -1,3 +1,6 @@
+
+/* Variables CSS */
+
 :root {
     --blue-color: #14213d;
     --orange-color: #fca311;
@@ -13,6 +16,9 @@
     --font-family: "Inter", sans-serif;
 }
 
+
+/* Valeures par défaut du site */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -22,6 +28,31 @@
 
     color: var(--black-color);
 }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Désactiver les styles des balises par défaut */
+
+a {
+    text-decoration: none;
+    color: inherit;
+
+}
+
+button {
+    border: none;
+    font: inherit;
+
+}
+
+
+
+/* Style de la barre de navigation */
 
 nav {
     display: flex;
@@ -47,18 +78,21 @@ nav {
 
 .nav-title {
     color: var(--white-color);
-}
-
-a {
     text-decoration: none;
-    color: inherit;
-}
-
-a:hover {
-    text-decoration: underline;
-    color: inherit;
 }
 
 .actual-menu {
     font-weight: bold;
+}
+
+/* Style du pied de page */
+
+footer {
+    display: flex;
+    margin-top: auto;
+
+    width: 100%;
+    background-color: var(--blue-color);
+    color: var(--white-color);
+    padding: var(--l);
 }
