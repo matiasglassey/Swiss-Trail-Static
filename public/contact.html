@@ -27,7 +27,6 @@
 
 </nav>
 
-<main>
         <ul>
             <li>Champs texte et numérique</li>
             <li>Champ password</li>
@@ -38,6 +37,47 @@
             <li>Zone de texte (paragraphe)</li>
             <li>Autre ?</li>
         </ul>
+
+
+<main class="main-contact">
+
+    <h1>Contactez-nous</h1>
+    <p>Une question ou une suggestion ? N'hésitez pas à nous contacter !</p>
+
+    <form method="post" class="form-contact">
+
+        <fieldset>
+            <legend>Formulaire de contact</legend>
+        <label>Entrez votre nom : </label>
+        <input type="text" name="nom" placeholder="Votre nom" required>
+
+        <label>Entrez un nombre de kilomètres :</label>
+        <input type="number" name="kilomètres" placeholder="Le nombre de kilomètres">
+
+        <label>Entrez votre mot de passe :</label>
+        <input type="password" name="mot-de-passe" placeholder="Votre mot de passe" required>
+
+        <label>Entrez votre courriel :</label>
+        <input type="email" name="courriel" placeholder="Votre courriel" required>
+
+        <label>Entrez un url :</label>
+        <input type="url" name="url" placeholder="Un url">
+
+        <label>Entrez une date :</label>
+        <input type="date" name="date" placeholder="Une date" required>
+
+        <label>Choisissez votre prochain trail :</label>
+        <input type="radio" name="prochain-trail" value="Trail A">
+        <input type="radio" name="prochain-trail" value="Trail B">
+
+
+            <label>Ajouter un commentaire :</label>
+        <textarea name="commentaire" placeholder="Votre commentaire"></textarea>
+
+        </fieldset>
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Annuler">
+    </form>
 </main>
 
 

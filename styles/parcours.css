@@ -1,0 +1,40 @@
+
+.main-parcours {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: var(--xl);
+    margin-bottom: var(--xl);
+
+    gap: var(--l);
+}
+
+
+.main-title {
+    display: flex;
+    position: absolute;
+    left: var(--l);
+
+    background-color: var(--grey-color);
+    padding: var(--s);
+    border-radius: var(--s);
+
+}
+
+.parcours-description {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: var(--xl);
+    margin-left: var(--l);
+    gap: var(--l);
+}
+
+
+
+.parcours-img {
+    width: 200px;
+    border-radius: var(--l);
+}
