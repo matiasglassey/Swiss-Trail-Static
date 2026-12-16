@@ -15,11 +15,12 @@
 .main-title {
     display: flex;
     position: absolute;
-    left: var(--l);
+    left: var(--xl);
 
     background-color: var(--grey-color);
     padding: var(--s);
     border-radius: var(--s);
+    color: var(--orange-color);
 
 }
 
@@ -28,10 +29,68 @@
     flex-direction: column;
 
     margin-top: var(--xl);
-    margin-left: var(--l);
     gap: var(--l);
 }
 
+
+
+.table-parcours {
+    max-width: 1000px;
+}
+
+.table-parcours table {
+    width: 80%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.table-parcours caption {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.table-parcours th,
+.table-parcours td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table-parcours thead {
+    background-color: #39834b;
+    color: white;
+}
+
+.table-parcours a {
+    color: #39834b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.table-parcours a:hover {
+    text-decoration: underline;
+}
+
+
+
+.parcours-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--xl);
+}
+
+
+.parcours-article {
+    display: flex;
+    flex-direction: column;
+    gap: var(--l);
+}
+
+.description_parcours {
+    background-color: var(--grey-color);
+    padding: var(--s);
+    max-width: 700px;
+    border-radius: var(--m);
+}
 
 
 .parcours-img {

@@ -1,0 +1,37 @@
+.main-evenements {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: var(--xl);
+    margin-bottom: var(--xl);
+
+    gap: var(--l);
+}
+
+.main-title {
+    display: flex;
+    position: absolute;
+    left: var(--xl);
+
+    background-color: var(--grey-color);
+    padding: var(--s);
+    border-radius: var(--s);
+    color: var(--blue-color);
+
+}
+
+.evenements-description {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: var(--xl);
+    gap: var(--l);
+}
+
+.evenement-details {
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--xl);
+}

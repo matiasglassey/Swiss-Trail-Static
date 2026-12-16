@@ -1,7 +1,69 @@
 .main-contact {
-    width: 80%;
+    max-width: 1000px;
+    padding: 20px;
 }
 
-.form-contact {
+.main-contact h1 {
+    margin-bottom: 5px;
+}
 
+.main-contact p {
+    margin-bottom: 20px;
+}
+
+.form-contact fieldset {
+    border: 1px solid;
+    border-radius: 8px;
+    padding: 25px;
+    background-color: #fafafa;
+}
+
+.form-contact legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-contact label {
+    display: inline-block;
+    margin: 10px 5px 10px 0;
+}
+
+.form-contact input:not([type="radio"]),
+.form-contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-contact input:focus,
+.form-contact textarea:focus {
+    outline: none;
+    border-color: #39834b;
+}
+
+.form-contact textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 10px;
+    resize: vertical;
+}
+
+.form-contact input[type="submit"],
+.form-contact input[type="reset"] {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-contact input[type="submit"] {
+    background-color: #39834b;
+    color: white;
+}
+
+.form-contact input[type="reset"] {
+    background-color: #ddd;
 }

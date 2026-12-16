@@ -1,8 +1,3 @@
-.header-img {
-    width: 50%;
-    border-radius: var(--m);
-
-}
 
 .main-index {
     flex: 1;
@@ -17,21 +12,30 @@
     gap: var(--l);
 }
 
+.logo_trail {
+    width: 70px;
+}
+
+
+
 .main-title {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
 
-    gap: var(--s);
+    gap: var(--m);
 }
 
+.header-img {
+    width: 70%;
+    border-radius: var(--m);
 
-
+}
 
 .buttons-box {
     display: flex;
-    width: 50%;
+    width: 70%;
     justify-content: center;
 
     background-color: var(--grey-color);
@@ -54,4 +58,13 @@
     color: var(--white-color);
 
     padding: var(--m);
+}
+
+
+.publicity {
+    display: flex;
+    background-color: var(--grey-color);
+    width: 70%;
+    height: 300px;
+    border-radius: var(--s);
 }
