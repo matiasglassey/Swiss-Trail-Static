@@ -1,5 +1,5 @@
 
-/* Variables CSS */
+/* Variables CSS réutilisable dans toute les pages*/
 
 :root {
     --blue-color: #14213d;
@@ -13,21 +13,20 @@
     --l: 30px;
     --xl: 50px;
 
-    --font-family: "Inter", sans-serif;
     --smartphones: 767px;
     --tablettess: 1023px;
     --desktops: 1024px;
 }
 
 
-/* Valeures par défaut du site */
+/* Valeurs par défaut du site */
 
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 
-    font-family: var(--font-family);
+    font-family: "Inter", sans-serif;
 
     color: var(--black-color);
 }
@@ -116,7 +115,7 @@ footer {
 }
 
 
-/* Responsive pour les appareils mobiles */
+/* Responsive de la barre de navigation pour les appareils mobiles */
 
 @media screen and (max-width: 767px) {
 

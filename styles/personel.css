@@ -1,0 +1,10 @@
+.main-personal {
+    display: flex;
+    flex-direction: column;
+}
+
+.personal-project,
+.personal-profile,
+.personal-contact {
+    margin-top: var(--l);
+}

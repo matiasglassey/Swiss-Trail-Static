@@ -33,37 +33,41 @@
 
     <form method="post" class="form-contact">
 
-        <fieldset>
-            <legend>Formulaire de contact</legend>
-        <label>Entrez votre nom : </label>
-        <input type="text" name="nom" placeholder="Votre nom" required>
+        <fieldset> <!-- Entoure le formulaire d'une bordure-->
+            <legend>Formulaire de contact</legend> <!-- Affiche la légende du formulaire -->
 
-        <label>Entrez un nombre de kilomètres :</label>
-        <input type="number" name="kilomètres" placeholder="Le nombre de kilomètres">
+        <label for="nom">Entrez votre nom : </label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
 
-        <label>Entrez votre mot de passe :</label>
-        <input type="password" name="mot-de-passe" placeholder="Votre mot de passe" required>
+        <label for="kilomètres">Entrez un nombre de kilomètres :</label>
+        <input type="number" id="kilomètres" name="kilomètres" placeholder="Le nombre de kilomètres">
 
-        <label>Entrez votre courriel :</label>
-        <input type="email" name="courriel" placeholder="Votre courriel" required>
+        <label for="mot-de-passe">Entrez votre mot de passe :</label>
+        <input type="password" id="mot-de-passe" name="mot-de-passe" placeholder="Votre mot de passe" required>
 
-        <label>Entrez un url :</label>
-        <input type="url" name="url" placeholder="Un url">
+        <label for="courriel">Entrez votre courriel :</label>
+        <input type="email" id="courriel" name="courriel" placeholder="Votre courriel" required>
 
-        <label>Entrez une date :</label>
-        <input type="date" name="date" placeholder="Une date" required>
+        <label for="url">Entrez un url :</label>
+        <input type="url" id="url" name="url" placeholder="Un url">
 
-        <label>Choisissez votre prochain trail :</label>
-        <input type="radio" name="prochain-trail" value="Trail A">
-            <label>Trail A</label>
-        <input type="radio" name="prochain-trail" value="Trail B">
-            <label>Trail B</label>
+        <label for="date">Entrez une date :</label>
+        <input type="date" id="date" name="date" placeholder="Une date" required>
+
+            <p>Choisissez votre prochain trail :</p>
+
+            <input type="radio" id="trail-a" name="prochain-trail" value="Trail A">
+            <label for="trail-a">Trail A</label>
+
+            <input type="radio" id="trail-b" name="prochain-trail" value="Trail B">
+            <label for="trail-b">Trail B</label>
 
 
-            <label>Ajouter un commentaire :</label>
-        <textarea name="commentaire" placeholder="Votre commentaire"></textarea>
+            <label for="commentaire">Ajouter un commentaire :</label>
+        <textarea id="commentaire" name="commentaire" placeholder="Votre commentaire"></textarea>
 
         </fieldset>
+        <!-- Boutons pour valider ou réinitialiser les champs sans sauvegarder -->
         <input type="submit" value="Envoyer">
         <input type="reset" value="Annuler">
     </form>
