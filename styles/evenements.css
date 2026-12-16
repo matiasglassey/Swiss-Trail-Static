@@ -35,3 +35,35 @@
     flex-direction: column;
     margin-top: var(--xl);
 }
+
+.urban-trail {
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--xl);
+    gap: var(--l);
+
+    background-color: var(--grey-color);
+    padding: var(--m);
+    border-radius: var(--m);
+}
+
+
+
+
+.urban-trail-title {
+    color: var(--orange-color);
+}
+
+
+.urbantrail-link {
+    color: dodgerblue;
+    text-decoration: underline;
+}
+
+.iframe-urbantrail {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: var(--s);
+}
